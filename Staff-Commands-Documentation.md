@@ -11,16 +11,19 @@ These commands will work anywhere on the network. The server does not matter.
 Commands that help with chat moderation.
 
 ### [Vote Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Vote-Commands "Vote Commands")
-In Progress
+In Progress <br>
+Crate and Vote commands.
 
 ### [Lag Prevention Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Lag-Prevention-Commands "Lag Prevention Commands")
-In Progress
+Commands to help prevent and fix lag.
 
 ### [Economy Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Economy-Commands "Economy Commands")
-In Progress
+In Progress <br>
+Commands to help moderate the economy.
 
 ### [Prism Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Prism-Commands "Prism Commands")
-In Progress
+In Progress <br>
+Basic Prism commands.
 
 ### [Miscellaneous Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Miscellaneous-Commands "Miscellaneous Commands")
 In Progress
