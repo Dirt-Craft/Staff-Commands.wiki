@@ -35,6 +35,14 @@
   <dd> Closes a ticket with no message. </dd>
 </dl>
 
+## Appeal Commands
+
+<dl>
+  <dt> !Accept (Reason) </dt>
+  <dd> Accepts an appeal. </dd>
+  <dt> !Deny (Reason) </dt>
+  <dd> Denies an appeal. </dd>
+
 ## Miscellaneous Commands
 
 <dl>
