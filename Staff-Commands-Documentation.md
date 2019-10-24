@@ -7,16 +7,21 @@ Note: Only Admins can run commands through the server specifics bots.
 ### [Network Punishment Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Network-Punishment-Commands "Network Punishment Commands")
 These commands will work anywhere on the network. The server does not matter.
 
-### Chat Commands
+### [Chat Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Chat-Commands "Chat Commands")
+Commands that help with chat moderation.
+
+### [Vote Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Vote-Commands "Vote Commands")
 In Progress
-### Vote Commands
+
+### [Lag Prevention Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Lag-Prevention-Commands "Lag Prevention Commands")
 In Progress
-### Lag Prevention Commands
+
+### [Economy Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Economy-Commands "Economy Commands")
 In Progress
-### Economy Commands
+
+### [Prism Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Prism-Commands "Prism Commands")
 In Progress
-### Prism Commands
-In Progress
-### Miscellaneous Commands
+
+### [Miscellaneous Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Miscellaneous-Commands "Miscellaneous Commands")
 In Progress
 
