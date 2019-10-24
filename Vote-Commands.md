@@ -10,4 +10,10 @@ If your server runs MC 1.12.2 these are the commands you want to use.
   <dd> Gives vote rewards to a user. </dd>
 </dl>
 
-## 1.7 IN PROGRESS
+## Other Crate Commands
+If your server runs MC 1.7.10 these are the commands you want to use.
+
+<dl>
+  <dt> /Crate Key (Username) </dt>
+  <dd> Gives a key to a player </dd>
+</dl>
