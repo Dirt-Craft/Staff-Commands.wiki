@@ -32,7 +32,7 @@ Example Format (3 Months): 3m
 <dl>
   <dt> /Ban (Username) (Reason) </dt>
   <dd> Permanently bans a user from the network. </dd>
-  <dt> /TepmBan (Username) (Time) (Reason) </dt>
+  <dt> /TempBan (Username) (Time) (Reason) </dt>
   <dd> Temporarily bans a user from the network. </dd>
   <dt> /IPBan (Username) (Time) (Reason) </dt>
   <dd> Temporarily bans any user from connecting under an IP. Do not provide a time for permanent. </dd>
