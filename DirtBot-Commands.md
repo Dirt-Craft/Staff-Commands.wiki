@@ -42,6 +42,7 @@
   <dd> Accepts an appeal. </dd>
   <dt> !Deny (Reason) </dt>
   <dd> Denies an appeal. </dd>
+</dl>
 
 ## Miscellaneous Commands
 
