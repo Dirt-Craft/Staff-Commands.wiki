@@ -14,9 +14,9 @@ You **MUST** provide a reason when using punishment commands.
 
 When you use your punishment permissions you **MUST** fill out a Sanctions report.
 
-[REDACTED](https://storage.googleapis.com/relay-assets/2015/07/_featuredContent/redacted.png) Sanctions Report Form link in #punishment-evidence on DirtCraft Staff Discord.
+[REDACTED](https://storage.googleapis.com/relay-assets/2015/07/_featuredContent/redacted.png) Sanctions Report Form link in [#punishment-evidence](https://discordapp.com/channels/568930779191574568/569639050944839684/586567355065171973) on DirtCraft Staff Discord.
 
-[REDACTED](https://storage.googleapis.com/relay-assets/2015/07/_featuredContent/redacted.png) Sanctions Google Sheet Database link in #punishment-evidence on DirtCraft Staff Discord.
+[REDACTED](https://storage.googleapis.com/relay-assets/2015/07/_featuredContent/redacted.png) Sanctions Google Sheet Database link in [#punishment-evidence](https://discordapp.com/channels/568930779191574568/569639050944839684/586567355065171973) on DirtCraft Staff Discord.
 
 ## Commands
 
