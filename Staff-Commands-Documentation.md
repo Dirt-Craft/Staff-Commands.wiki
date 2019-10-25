@@ -25,6 +25,12 @@ Commands to help moderate the economy.
 In Progress <br>
 Basic Prism commands.
 
+### [Worldedit Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/WorldEdit-Commands "WorldEdit Commands")
+In Progress
+
+### [Helpful Admin Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Helpful-Admin-Commands "Helpful Admin Commands")
+In Progress
+
 ### [Miscellaneous Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Miscellaneous-Commands "Miscellaneous Commands")
 In Progress
 
