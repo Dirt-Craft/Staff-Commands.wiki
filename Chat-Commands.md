@@ -16,3 +16,10 @@
   <dt> /Broadcast (Message)
   <dd> Broadcasts a message to the server </dd>
 </dl>
+
+## Grief Prevention Specific Commands
+The following only work when grief prevention is installed/
+#### `/separate <player1> <player2>`
+Forces two players to ignore each other in chat
+#### `/unseparate <player1> <player2>`
+Reverses /separate
