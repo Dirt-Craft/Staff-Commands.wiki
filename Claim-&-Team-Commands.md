@@ -45,3 +45,11 @@ This covers two different protection methods. Any server will have one of the fo
 <dt> /setaccruedclaimblocks <player> <amount> (/scb) </dt>
 <dd> Updates a player's accrued claim block total. </dd>
 </dl>
+
+## Notes:
+when making an admin claim with holograms run these two commands to prevent despawning: <br>
+**`/cf entity-spawn minecraft:armor_stand true`** <br>
+**`/cf entity-chunk-spawn minecraft:armor_stand true`**
+
+## Additional resources:
+[Grief Prevention Wiki](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#adjustbonusclaimblocks-player-amount-world)
