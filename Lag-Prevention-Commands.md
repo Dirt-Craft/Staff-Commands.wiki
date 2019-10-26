@@ -8,7 +8,7 @@
 </dl>
 
 ## Remove Entities Commands
-
+All players should be given notice before these commands are used
 <dl>
   <dt> /RE -h </dt>
   <dd> Removes all hostile entities. </dt>
@@ -23,6 +23,8 @@
 ## Lag Profiling
 
 <dl>
+  <dt> /gc </dt>
+  <dd> Shows extremely basic server info. </dd>
   <dt> /Profile E (Time in Seconds) </dt>
   <dd> Profiles the server for laggy entities. Default 30 seconds. </dd>
   <dt> /Spark Start --only-ticks-over 400 </dt>
