@@ -29,7 +29,7 @@ When you use your punishment permissions you **MUST** fill out a Sanctions repor
 Example Format (1 Week): 1w <br>
 Example Format (3 Months): 3m
 
-#### Adding Sanctions
+### Adding Sanctions
 <dl>
   <dt> /Ban (Username) (Reason) </dt>
   <dd> Permanently bans a user from the network. </dd>
@@ -50,10 +50,13 @@ Example Format (3 Months): 3m
   <dt> /Warn (Username) (Reason)
   <dd> Warns a user. </dd>
 </dl>
-#### Viewing Sanctions / Checking player stats.
+
+### Viewing Sanctions / Checking player stats.
 <dl>
-  <dt> history (username) </dt>
+  <dt> /history (username) </dt>
   <dd> Shows past punishments. </dd>
-  <dt> warnings (username) </dt>
+  <dt> /warnings (username) </dt>
   <dd> Shows past warnings. </dd>
+  <dt> /dupeip (username) </dt>
+  <dd> shows accounts who have used same IP. </dd>
 </dl>
