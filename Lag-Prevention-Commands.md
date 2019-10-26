@@ -38,3 +38,5 @@ All players should be given notice before these commands are used
 <dl>
   <dt> /UnloadChunks </dd>
   <dd> Alias: /UC <br> Unloads all chunks. </dd>
+  <dt> /clwhitelist</dd>
+  <dd> Add an item to the clearlag item whitelist </dd>
