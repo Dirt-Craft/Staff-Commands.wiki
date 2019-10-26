@@ -46,6 +46,33 @@
   <dd> Shows users experience. </dd>
 </dl>
 
+### Economy
+Do not spawn in cash for yourself. This is highly frowned upon, Just spawn in items if you want something.
+<dl>
+  <dt> /eco add (username) (amount) </dt>
+  <dd> Gives a player some cash. </dd>
+  <dt> /eco remove (username) (amount) </dt>
+  <dd> Removes some cash from a player. </dd>
+  <dt> /eco set (username) (amount) </dt>
+  <dd> Sets a players cash. </dd>
+</dl>
+
+### Advancements
+
+#### PARAMS
+- everything - all advancements
+- from - a specific advancement and all of its child advancements
+- only - just the id specified
+- through - the specific id, all of its parent advancements, and all of its child advancements
+- until - give specific advancement and all of its parent advancements <br>
+IDS: https://minecraft.gamepedia.com/Advancements
+<dl>
+  <dt> /advancement grant (username) (param) (advancement id) </dt>
+  <dd> Grants an advancement to a player. </dd>
+  <dt> /advancement revoke (username) (param) (advancement id) </dt>
+  <dd> Revokes an advancement from a player. </dd>
+</dl>
+
 ### Other
 <dl>
   <dt> /sudo (username) </dt>
