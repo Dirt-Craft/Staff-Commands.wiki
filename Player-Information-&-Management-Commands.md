@@ -15,7 +15,9 @@
   <dt> /checknotes (username) </dt>
   <dd> Shows all notes. </dd>
 </dl>
+
 ## Management Commands
+
 ### Teleportation
 <dl>
   <dt> /tphere (username) </dt>
@@ -25,6 +27,7 @@
   <dt> /spawn other (name) </dt>
   <dd> Teleports someone to spawn. </dd>
 </dl>
+
 ### Inventory & Experience
 <dl>
   <dt> /invsee (username) </dt>
@@ -42,7 +45,9 @@
   <dt> /exp set (username) </dt>
   <dd> Shows users experience. </dd>
 </dl>
+
 ### Mod specific
+
 #### Baubles
 <dl>
   <dt> /baubles clear (username) </dt>
