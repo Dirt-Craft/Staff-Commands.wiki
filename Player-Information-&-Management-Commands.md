@@ -46,16 +46,16 @@
   <dd> Shows users experience. </dd>
 </dl>
 
+### Other
+<dl>
+  <dt> /sudo (username) </dt>
+  <dd> Forces the player to run a command. </dd>
+</dl>
+
 ### Mod specific
 
 #### Baubles
 <dl>
   <dt> /baubles clear (username) </dt>
   <dd> Clears a players bauble inventory. </dd>
-</dl>
-
-### Other
-<dl>
-  <dt> /sudo (username) </dt>
-  <dd> Forces the player to run a command. </dd>
 </dl>
