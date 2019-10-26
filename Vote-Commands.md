@@ -1,5 +1,5 @@
 ## HuskeyCrate Commands
-If your server runs MC 1.12.2 these are the commands you want to use.
+**If your server runs MC 1.12.2 these are the commands you want to use.**
 
 <dl>
   <dt> /HC Block VoteCrate (BlockID) </dt>
@@ -11,14 +11,14 @@ If your server runs MC 1.12.2 these are the commands you want to use.
 </dl>
 
 ## Other Crate Commands
-If your server runs MC 1.7.10 these are the commands you want to use.
+**If your server runs MC 1.7.10 these are the commands you want to use.**
 
 <dl>
   <dt> /Crate Key (Username) </dt>
   <dd> Gives a key to a player </dd>
 </dl>
 
-If your server is SF3 these are the commands you want to use.
+**If your server is SF3 these are the commands you want to use.**
 <dl>
   <dt> /HC Block Crate (BlockID) </dt>
   <dd> Gives a Crate to place. Default is chest. </dd>
