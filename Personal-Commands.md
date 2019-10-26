@@ -10,8 +10,10 @@
 
 ## Movement
 <dl>
+<dt> /speed (1-10) </dt>
+<dd> Changes your speed. </dd>
 <dt> /fly </dt>
-<dd> Engages flight capabilities </dd>
+<dd> Engages flight capabilities. </dd>
 <dt> /tppos (x) (y) (z) </dt>
 <dd> Teleports you to the supplied coordinates. </dd>
 <dt> /tppos -c  (x) (y) (z) </dt>
