@@ -17,7 +17,7 @@ Crate and Vote commands.
 ### [Lag Prevention Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Lag-Prevention-Commands "Lag Prevention Commands")
 Commands to help prevent and fix lag.
 
-### [Economy Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Economy-Commands "Economy Commands")
+### [Economy & Item Restriction Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Economy-Commands "Economy Commands")
 In Progress <br>
 Commands to help moderate the economy.
 
