@@ -1,13 +1,17 @@
 ### Helpers
 Helpers are the first tier of support, and is the most junior rank of staff.
-Helpers duties include helping others, Enforcing the rules and moderating chat.
+Helpers duties include helping others, Enforcing the rules and moderating chat
+as well as answering tickets.
 
 #### Duties
  - Helping players
  - Enforcing Rules
  - Moderating chat
+ - Assigning Tickets
 
 #### Powers
+ - Staff chat access
+ - Ticket Access
  - Temporary Sanctions
  - Social Spy
 
@@ -27,12 +31,11 @@ helpers have.
 #### Powers
  - Helpers powers.
  - Prism*
- - JEI access
  - Full sanctions
  - Claim management
  - Access to homes
  - Access to inventories
- - Full teleport access
+ - Ability to teleport anywhere
  
 #### Notes:
  1. Do not do radius searches in excess of 75 blocks as it may lag / freeze the server.
@@ -45,7 +48,6 @@ spawn.
 
 #### Duties
  - Helpers & Moderators duties.
- - World edit*
  - Compensating players
  - Managing spawn
  - Managing their packs staff**
@@ -54,15 +56,18 @@ spawn.
  - Banning troublesome items.
 
 #### Powers
- - Helpers & Moderators powers.
- - Command block access.
- - Server sign access.
- - Ability to compensate players.
- - Ability to ban items.
+ - Helpers & Moderators powers
+ - World edit*
+ - JEI Access
+ - Ability to ban items
+ - Ability to Recruit & Promote staff**
+ - Ability to teleport others anywhere
+ - Discord Console Access***
 
 #### Notes
 1. Make sure you understand how to use this before doing anything serious. As a general rule of thumb, More then 500k blocks can freeze the server.
-2. You need to put all wanted promotions on the trello to be executed by the managers / owners.
+2. You need to put all wanted rank changes on the trello to be executed by the managers / owners.
+3. You can type commands in the discord chat to execute on any server. Don't abuse this or you can and will be demoted.
 
 ### Network Admins
 Network admins are not really different then regular admins, in terms of power they are less then a designated packs admins,
@@ -70,7 +75,9 @@ meaning if an admin assigned to a pack says something and the network admin isn'
 that server the rostered admin has more say. The only difference is they have admin perms on all servers.
 
 #### Duties & Powers
- - Same as Admin.
+ - Same powers as Admin.
+ - Helping servers without staff
+ - Helping with excessive tickets
  
 ### Managers
  Managers are the final tier of staff. Managers are specialized to a specific task, As such their duties
