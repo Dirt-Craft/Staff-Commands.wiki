@@ -51,13 +51,14 @@ spawn.
  - Managing their packs staff**
  - Dealing with Advanced issues
  - Dealing with troublesome players
+ - Banning troublesome items.
 
 #### Powers
  - Helpers & Moderators powers.
- - Command block access
- - Server sign access
- - Ability to give players creative for compensation issues
- - Ability to delete dims*
+ - Command block access.
+ - Server sign access.
+ - Ability to compensate players.
+ - Ability to ban items.
 
 #### Notes
 1. Make sure you understand how to use this before doing anything serious. As a general rule of thumb, More then 500k blocks can freeze the server.
