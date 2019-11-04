@@ -7,6 +7,18 @@ Note: Only Admins can run commands through the server specifics bots.
 ### [Network Punishment Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Network-Punishment-Commands "Network Punishment Commands")
 These commands will work anywhere on the network. The server does not matter.
 
+### [Personal Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Personal-Commands "Personal Commands")
+Commands that help with monitoring and compensating players.
+
+### [Player Management Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Player-Management-Commands "Player Management Commands")
+Commands to view and edit details of player accounts.
+
+### [Claim Management Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Claim-Management-Commands "Claim Management Commands")
+Commands to view and edit details of player claims.
+
+### [Lag Prevention Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Lag-Prevention-Commands "Lag Prevention Commands")
+Commands to help prevent and fix lag.
+
 ### [Chat Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Chat-Commands "Chat Commands")
 Commands that help with chat moderation.
 
@@ -14,10 +26,7 @@ Commands that help with chat moderation.
 In Progress <br>
 Crate and Vote commands.
 
-### [Lag Prevention Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Lag-Prevention-Commands "Lag Prevention Commands")
-Commands to help prevent and fix lag.
-
-### [Economy & Item Restriction Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Economy-Commands "Economy Commands")
+### [Economy Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Economy-Commands "Economy Commands")
 In Progress <br>
 Commands to help moderate the economy.
 
