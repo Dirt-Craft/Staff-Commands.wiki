@@ -26,9 +26,12 @@ Commands that help with chat moderation.
 In Progress <br>
 Crate and Vote commands.
 
-### [Economy Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Economy-Commands "Economy Commands")
+#Placeholders
+
+### [Economy & Item Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Economy-&-Item-Commands "Economy & Item Commands")
 In Progress <br>
 Commands to help moderate the economy.
+Includes some commands to ban items too.
 
 ### [Prism Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Prism-Commands "Prism Commands")
 In Progress <br>
