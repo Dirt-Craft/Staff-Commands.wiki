@@ -8,7 +8,7 @@ Note: Only Admins can run commands through the server specifics bots.
 These commands will work anywhere on the network. The server does not matter.
 
 ### [Personal Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Personal-Commands "Personal Commands")
-Commands that help with monitoring and compensating players.
+Cheat-like commands that help with monitoring and compensating players.
 
 ### [Player Management Commands](https://github.com/Dirt-Craft/Staff-Commands/wiki/Player-Management-Commands "Player Management Commands")
 Commands to view and edit details of player accounts.
