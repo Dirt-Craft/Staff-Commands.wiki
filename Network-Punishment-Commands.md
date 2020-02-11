@@ -28,7 +28,7 @@ When you use your punishment permissions you **MUST** fill out a Sanctions repor
 * w = Weeks
 * mo = Months
 
-Example Format (3 hours): 3h
+Example Format (3 hours): 3h <br>
 Example Format (1 Week): 1w <br>
 Example Format (3 Months): 3mo
 
