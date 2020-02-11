@@ -21,33 +21,36 @@ When you use your punishment permissions you **MUST** fill out a Sanctions repor
 ## Commands
 
 #### Time Format
-* S = Second
-* D = Day
-* W = Week
-* M = Month
+* s = Seconds
+* m = Minutes
+* h = Hours
+* d = Days
+* w = Weeks
+* mo = Months
 
+Example Format (3 hours): 3h
 Example Format (1 Week): 1w <br>
-Example Format (3 Months): 3m
+Example Format (3 Months): 3mo
 
 ### Adding Sanctions
 <dl>
-  <dt> /Ban (Username) (Reason) </dt>
+  <dt> /ban (Username) (Reason) </dt>
   <dd> Permanently bans a user from the network. </dd>
-  <dt> /TempBan (Username) (Time) (Reason) </dt>
+  <dt> /tempban (Username) (Time) (Reason) </dt>
   <dd> Temporarily bans a user from the network. </dd>
-  <dt> /IPBan (Username) (Time) (Reason) </dt>
+  <dt> /ipban (Username) (Time) (Reason) </dt>
   <dd> Temporarily bans any user from connecting under an IP. Do not provide a time for permanent. </dd>
-  <dt> /Unban (Username) </dt>
+  <dt> /unban (Username) </dt>
   <dd> Unbans a user. </dd>
-  <dt> /Mute (Username) (Reason) </dt>
+  <dt> /mute (Username) (Reason) </dt>
   <dd> Permanently mutes a user. </dd>
-  <dt> /TempMute (Username) (Time) (Reason) </dt>
+  <dt> /tempmute (Username) (Time) (Reason) </dt>
   <dd> Temporarily mutes a user. </dd>
-  <dt> /Unmute (Username) </dt>
+  <dt> /unmute (Username) </dt>
   <dd> Unmutes a user. </dd>
-  <dt> /Kick (Username) (Reason) </dt>
+  <dt> /kick (Username) (Reason) </dt>
   <dd> Kicks a user. </dd>
-  <dt> /Warn (Username) (Reason)
+  <dt> /warn (Username) (Reason)
   <dd> Warns a user. </dd>
 </dl>
 
