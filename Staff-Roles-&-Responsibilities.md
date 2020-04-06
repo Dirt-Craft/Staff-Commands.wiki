@@ -86,3 +86,13 @@ that server the rostered admin has more say. The only difference is they have ad
  
 #### Duties & Powers
   - [REDACTED]
+
+### Network Helpers
+Always one there shall be, no more, no less.
+
+#### Current Holder: Tech
+
+#### Powers
+ - Code Monkey
+ - Constant pinging
+ - Being that guy that's always there despite not being invited. You know, the one everybody wants to smack with a fish.
