@@ -27,6 +27,8 @@
   <dd> sf4 </dt>
   <dt> RLCraft </dt>
   <dd> rl </dt>
+<dt> Roguelike Adventures & Dungeons </dt>
+  <dd> rad </dt>
   <dt> Sky Odyssey </dt>
   <dd> ody </dt>
   <dt> Stoneblock </dt>
